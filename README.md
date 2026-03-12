@@ -20,7 +20,7 @@ The project uses a 6-step Python pipeline and a local LLM (Ollama) to transform 
 └── lean_project/            # The Lean 4 project environment
     ├── lakefile.lean        # Lean package configuration
     └── Basic.lean           # Global variables and definitions
-
+```
 ### 3. Pipeline Execution (English Version)
 
 Please run the scripts in the following order. **Note:** The output of each script serves as the input for the next one.
