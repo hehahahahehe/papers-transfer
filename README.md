@@ -21,7 +21,7 @@ The project uses a 6-step Python pipeline and a local LLM (Ollama) to transform 
     ├── lakefile.lean        # Lean package configuration
     └── Basic.lean           # Global variables and definitions
 
-### Pipeline Execution (English Version)
+### 3. Pipeline Execution (English Version)
 
 Please run the scripts in the following order. **Note:** The output of each script serves as the input for the next one.
 
@@ -36,7 +36,7 @@ Please run the scripts in the following order. **Note:** The output of each scri
 
 ---
 
-### Manual Verification
+### 4. Manual Verification
 
 If the autonomous repair loop (Step 6) encounters a logical bottleneck that it cannot solve, you can enter the Lean workspace to debug manually:
 
