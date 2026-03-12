@@ -1,0 +1,8 @@
+# 忽略 Lean 的依赖包和编译产物
+.lake/
+lake-packages/
+build/
+
+# 之前的 Python 忽略规则也保留
+.venv/
+config.py

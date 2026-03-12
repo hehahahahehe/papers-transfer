@@ -1,0 +1,15 @@
+# Lean 4 / Lake
+.lake/
+build/
+lean_packages/
+
+# Python
+.venv/
+__pycache__/
+*.pyc
+cleaned_draft.txt
+structured_paper.md
+
+# OS
+.DS_Store
+Thumbs.db
