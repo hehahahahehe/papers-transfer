@@ -20,3 +20,26 @@ The project uses a 6-step Python pipeline and a local LLM (Ollama) to transform 
 └── lean_project/            # The Lean 4 project environment
     ├── lakefile.lean        # Lean package configuration
     └── Basic.lean           # Global variables and definitions
+
+### Pipeline Execution (English Version)
+
+Please run the scripts in the following order. **Note:** The output of each script serves as the input for the next one.
+
+| Step | Command | Description |
+| :--- | :--- | :--- |
+| **Step 1** | `python 1_pdf_extraction.py` | Extracts clean text from the PDF. |
+| **Step 2** | `python 2_structuring.py` | Identifies the structure of theorems and proofs. |
+| **Step 3** | `python 3_symbol_extraction.py` | **Core:** Automatically updates mathematical symbols in `Basic.lean`. |
+| **Step 4** | `python 4_rag_mapping.py` | Builds the RAG (Retrieval-Augmented Generation) mapping. |
+| **Step 5** | `python 5_batch_translation.py` | Generates initial Lean 4 code from the paper. |
+| **Step 6** | `python 6_autonomous_repair.py` | Starts the Lean compiler auto-repair loop. |
+
+---
+
+### Manual Verification
+
+If the autonomous repair loop (Step 6) encounters a logical bottleneck that it cannot solve, you can enter the Lean workspace to debug manually:
+
+```bash
+cd lean_project
+lake build
