@@ -1,3 +1,15 @@
+## 项目方向 / Project Direction
+
+**中文**
+
+基于当前大语言模型（LLM）的发展，尤其是 Codex 所提供的多模态能力，将论文转化为 Lean 已不再需要依赖多款外部软件的协助。我正在寻找这一流程中仍可优化的部分，希望进一步减少整个工作流的 Token 消耗。关于 LLM 将定理转化为 Lean 的能力，请参阅我的 [AutoLean 项目](https://github.com/hehahahahehe/autolean-integrated)，其中提供了一些初步测试结果。
+
+**English**
+
+With the capabilities of current large language models (LLMs)—particularly the multimodal capabilities provided by Codex—translating papers into Lean no longer requires assistance from multiple external software tools. I am exploring opportunities to optimize this process and reduce token consumption across the workflow. For an initial evaluation of LLMs' ability to translate theorems into Lean, please see my [AutoLean project](https://github.com/hehahahahehe/autolean-integrated), which provides a small set of preliminary benchmark results.
+
+---
+
 # Formalizing "On Rational Quadratic Cocycles" in Lean 4
 
 This repository contains an automated pipeline designed to formalize mathematical results from research papers into **Lean 4**. The current example focus is on **"On Rational Quadratic Cocycles"** by **Lennart Gehrmann**.
